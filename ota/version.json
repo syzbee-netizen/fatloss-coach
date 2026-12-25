@@ -1,7 +1,7 @@
 {
-  "version": "2.4.0",
-  "zipUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/bundle-2.4.0.zip",
-  "apkVersion": "2.4.0",
-  "apkUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/Fatloss-Coach-v2.4.0.apk",
-  "notes": "新增桌面 Widget（黑白版＋透明度＋早午晚餐影相快捷＋飲水）、App 內一鍵更新 APK、修正中文輸入法、多張食物相片合併分析、自動使用登入電郵名稱、頂部週曆與 Live 時鐘"
+  "version": "2.4.1",
+  "zipUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/bundle-2.4.1.zip",
+  "apkVersion": "2.4.1",
+  "apkUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/Fatloss-Coach-v2.4.1.apk",
+  "notes": "新增共 7 款桌面 Widget（2×1 膠囊、2×2 精簡影相、4×2 卡路里、4×2 營養素三環、2×2 睡眠評分、2×2 體重飲水、4×2 每日運動），全部支援白／黑版與透明度調節"
 }
