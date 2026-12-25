@@ -1,5 +1,7 @@
 {
-  "version": "2.3.4",
-  "zipUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/bundle-2.3.4.zip",
-  "notes": "每日體重置頂、只保留一鍵同步、AI影相與常用食物合併一欄（一行2-4款）、影相/Upload分開兩掣、修正AI額度錯誤、移除配餐版"
+  "version": "2.4.0",
+  "zipUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/bundle-2.4.0.zip",
+  "apkVersion": "2.4.0",
+  "apkUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/Fatloss-Coach-v2.4.0.apk",
+  "notes": "新增桌面 Widget（黑白版＋透明度＋早午晚餐影相快捷＋飲水）、App 內一鍵更新 APK、修正中文輸入法、多張食物相片合併分析、自動使用登入電郵名稱、頂部週曆與 Live 時鐘"
 }
