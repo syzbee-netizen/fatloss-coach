@@ -1,7 +1,7 @@
 {
-  "version": "2.4.2",
-  "zipUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/bundle-2.4.2.zip",
-  "apkVersion": "2.4.2",
-  "apkUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/Fatloss-Coach-v2.4.2.apk",
-  "notes": "升級 2×2 全能卡路里 Widget（更大字體＋均勻排位：剩餘熱量圓環、目標/飲食/運動/體重、各餐影相＋一鍵飲水）"
+  "version": "2.4.3",
+  "zipUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/bundle-2.4.3.zip",
+  "apkVersion": "2.4.3",
+  "apkUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/Fatloss-Coach-v2.4.3.apk",
+  "notes": "修正 2×2 Widget 實機排版：剩餘熱量完整藍環顯示、右邊 4 行貼齊圓環不再拉散、半透明背景加幼邊框更立體"
 }
