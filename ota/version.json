@@ -1,7 +1,7 @@
 {
-  "version": "2.4.4",
-  "zipUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/bundle-2.4.4.zip",
+  "version": "2.4.5",
+  "zipUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/bundle-2.4.5.zip",
   "apkVersion": "2.4.4",
   "apkUrl": "https://syzbee-netizen.github.io/fatloss-coach/ota/Fatloss-Coach-v2.4.4.apk",
-  "notes": "2×2 Widget 上排改為左右 50/50 置中對齊（對正下排兩粒掣，不再偏左），圓環放大至 82dp"
+  "notes": "修復睡眠分數顯示（自動按深層/REM/時長/清醒計算）、新增「📅 趨勢」月曆總覽（當日 kcal、蛋白達標橙點、月度 4 項統計）"
 }
